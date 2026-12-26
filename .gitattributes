@@ -1,5 +1,4 @@
 *.exe binary
-*.md text eol=lf
-update.txt text eol=lf
-SHA256SUMS text eol=lf
-.gitattributes text eol=lf
+*.md -text
+*.sha256 -text
+SHA256SUMS -text
